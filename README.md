@@ -1,6 +1,6 @@
 # stabil_db
 
-**Графичен вход (login) към SQL Server + готов SQLAlchemy ORM модел на базата данни на StabilDi (Microinvest).**
+**Графичен вход (login) към SQL Server + готов SQLAlchemy ORM модел на базата данни на Microinvest.**
 
 Пакетът съчетава два компонента:
 
@@ -438,4 +438,4 @@ Close_Connection_DB_INFO()
 
 ## Лиценз
 
-Определя се от автора на пакета — добавете тук предпочитания лиценз (напр. MIT), ако все още не е зададен.
+MIT
