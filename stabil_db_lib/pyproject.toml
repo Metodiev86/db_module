@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stabil_db"
+version = "0.1.0"
+dependencies = [
+    "customtkinter",
+    "sqlalchemy",
+    "pillow",
+    "pyodbc"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Важно: Включва папката assets и нейните изображения в инсталирания пакет
+[tool.setuptools.package-data]
+"stabil_db" = ["assets/*"]
